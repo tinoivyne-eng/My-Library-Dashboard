@@ -1,0 +1,179 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #1f2937;
+  color: white;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links button {
+  background: none;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 6px 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.links button:hover {
+  color: #60a5fa;
+}
+
+.links button.active-link {
+  color: #60a5fa;
+  border-bottom: 2px solid #60a5fa;
+}
+
+.container {
+  padding: 30px;
+}
+
+.Texts {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 220px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  cursor: default;
+}
+
+.card:hover {
+  background-color: rgb(201, 201, 201);
+  transition: 0.3s;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+}
+
+table th {
+  background: rgba(25, 102, 255, 0.792);
+  color: white;
+  padding: 15px;
+}
+
+table td {
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+ul {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+li {
+  padding: 10px;
+}
+
+.return-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.return-btn:hover {
+  background: #dc2626;
+}
+
+h1 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.borro {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.borrow-form {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  margin-top: 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.borrow-form label {
+  display: block;
+  margin-bottom: 8px;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.borrow-form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.borrow-form select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+.borrow-form button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.borrow-form button:hover {
+  background-color: #2980b9;
+}
+
+.borrow-form button:active {
+  transform: scale(0.98);
+}
